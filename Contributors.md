@@ -10,7 +10,7 @@ To contribute, you will need (of course) to be able to build and start the docum
 2. Run `git clone https://github.com/themesberg/flowbite-angular.git`
 3. Run `npm i`
 > [!WARNING]
-> If some errors happen, check the logs ; it could be some dependencies outside NodeJs (example with [parcel library](https://github.com/parcel-bundler/watcher) ; this library needs a C++ compiler installed on the computer)
+> If some errors happen, check the logs ; it could be some dependencies outside Node.js (example with [parcel library](https://github.com/parcel-bundler/watcher) ; this library needs a C++ compiler installed on the computer)
 4. Run `npm run docs:serve`
 > [!TIP]
 > This will start local dev server on `loalhost:4200`
