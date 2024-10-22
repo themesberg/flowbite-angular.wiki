@@ -17,4 +17,4 @@ To contribute, you will need (of course) to be able to build and start the docum
 
 ## How can I contribute
 
-You won't be able to create branches inside the `flowbite-angular` repository. Instead, you can create a `fork` of the project, work on this fork and then create a `Pull Request` to this repository. You can see the complete documentation in the [GitHub documentation](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project)
+You won't be able to create branches inside the `flowbite-angular` repository. Instead, you can create a `fork` of the project, work on this fork and then create a `Pull Request`. You can see the complete documentation in the [GitHub documentation](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project)
