@@ -2,7 +2,4 @@
 
 You will find here technical information about the documentation and the library
 ***
-Here are some useful links for you if you want to know how the deployment process happen.
-* 
-* 
-* 
+* [Technical information](https://github.com/themesberg/flowbite-angular/wiki/Technical-information-%E2%80%90-Home)
