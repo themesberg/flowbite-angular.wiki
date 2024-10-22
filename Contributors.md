@@ -13,7 +13,7 @@ To contribute, you will need (of course) to be able to build and start the docum
 > If some errors happen, check the logs ; it could be some dependencies outside Node.js (example with [parcel library](https://github.com/parcel-bundler/watcher) ; this library needs a C++ compiler installed on the computer)
 4. Run `npm run docs:serve`
 > [!TIP]
-> This will start local dev server on `loalhost:4200`
+> This will start local dev server on `localhost:4200`
 
 ## How can I contribute
 
