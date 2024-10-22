@@ -1,5 +1,5 @@
 # Welcome to the flowbite-angular wiki!
 
-You will find here technical information about the documentation and the library
+> [!WARNING]
+> You will only find technical documentation here. To see the library documentation, how to install / use it on angular projets, please go on the [library documentation](https://flowbite-angular.com)
 ***
-* [Technical information](https://github.com/themesberg/flowbite-angular/wiki/Technical-information-%E2%80%90-Home)
